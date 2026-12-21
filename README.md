@@ -34,6 +34,8 @@ The aim is to support facilities professionals in assessing operating conditions
 
 ## Dashboard Experience
 
+<a href="https://youtu.be/Hm_bfI5oNlw"><img src="assets/readme/dashboard-video-cover.webp" alt="HVAC Monitoring Dashboard — watch the walkthrough" width="520"></a>
+
 [Watch the interactive dashboard walkthrough](https://youtu.be/Hm_bfI5oNlw) to see how the spatial and time-based views work together.
 
 ### Building and Zone Monitoring
