@@ -1,6 +1,6 @@
 # HVAC Energy Analytics & Predictive Intelligence
 
-### Building Performance · Spatial Analytics · Machine Learning
+![HVAC Energy Analytics and Predictive Intelligence — conceptual architectural illustration](assets/readme/hvac-hero.png)
 
 > Turning building operational data into actionable intelligence for energy efficiency and occupant comfort.
 
@@ -42,9 +42,17 @@ The aim is to support facilities professionals in assessing operating conditions
 
 Interactive floor-plan heatmaps make temperature deviations visible in their physical context. Facilities teams can compare supply-air temperature with deviation from room setpoint, select a floor or time period, and identify zones that may require attention.
 
+<p align="center"><img src="assets/readme/building-heatmap.jpg" alt="Actual Tableau dual heatmap for supply-air temperature and room temperature deviation" width="580"></p>
+
+*Original dashboard view comparing supply-air temperature and temperature deviation at a selected hour.*
+
 ### Room-Level Diagnostics
 
 Users can examine room temperature, supply-air temperature, setpoints, damper position and airflow over time. Detailed tooltips and hourly navigation help connect changes in thermal conditions with equipment behaviour.
+
+<p align="center"><img src="assets/readme/room-detail.png" alt="Actual room-level dashboard with heatmaps and temperature, airflow and damper trends" width="720"></p>
+
+*Original room-level dashboard export combining spatial and time-series analysis.*
 
 ### Operational Context
 
@@ -110,7 +118,7 @@ Developed by Adam Jinghao Chen, Diego Ernesto Díaz Iturbe, Phuc Nguyen and Sand
 
 ## Repository Scope
 
-This portfolio repository documents the research methodology, dashboard experience and my contribution. Original building telemetry, extracts, database connection details and the full packaged Tableau workbook are not redistributed. The original model training notebooks are not currently available in this repository. Accordingly, this is a research showcase rather than a fully reproducible implementation.
+This portfolio repository documents the research methodology, dashboard experience and my contribution. Original building telemetry, extracts, database connection details and the full packaged Tableau workbook are not redistributed. The original model training notebooks are not currently available in this repository. Accordingly, this is a research showcase rather than a fully reproducible implementation. The dashboard captures come from original project documentation; the banner is a conceptual illustration, not a photograph of Building B.
 
 For full project context, visit the [official research website](https://ai4hvac.notion.site/).
 
